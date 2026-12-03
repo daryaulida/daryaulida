@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://otido.dev"><img src="https://img.shields.io/badge/otido.dev-portfolio-00E5A0?style=flat-square" alt="otido.dev"></a>
-  <a href="https://t.me/daria_ulida"><img src="https://img.shields.io/badge/Telegram-@daria__ulida-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://t.me/otido_dev"><img src="https://img.shields.io/badge/Telegram-@otido__dev-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:hello@otido.dev"><img src="https://img.shields.io/badge/Email-hello@otido.dev-555?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Grodno,_Belarus-remote_worldwide-444?style=flat-square" alt="Location">
 </p>
@@ -50,4 +50,4 @@ Front-end projects and landing pages from this profile — each one is live on G
 
 ### Let's work together
 
-Need a website, SEO or a bot for your business? Write to me in [Telegram](https://t.me/daria_ulida) or leave a request at [otido.dev](https://otido.dev/kontakty/) — I reply within a working day.
+Need a website, SEO or a bot for your business? Write to me in [Telegram](https://t.me/otido_dev) or leave a request at [otido.dev](https://otido.dev/kontakty/) — I reply within a working day.
